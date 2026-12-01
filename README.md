@@ -1,13 +1,22 @@
-# Hello 👋
+# Hey, I’m Erica. 👋
 
-I'm Erica — I've been building websites since 1998 and working in WordPress since 2005. Through Fat Pony (fatpony.me) I do custom WordPress and Shopify development for small business owners: plugin development, WCAG 2.x AA/AAA accessibility audits, PageSpeed optimization, technical SEO setup, and the DNS and email configuration nobody else wants to touch. I'm a plugin author and have worked with the AwesomeMotive plugin suites since 2014. Currently accepting new clients.
+I'm a self-taught web dev, building my first websites in 1998. I'm still helping clients with their websites through my business, [Fat Pony](https://fatpony.me).
 
-## Quick Stats
-<!--
-**ericakfranz/ericakfranz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
-- 🤖 I’m currently building websites at [Fat Pony](https://fatpony.me) (WordPress & Shopify Sites)
-- 🎨 I'm currently living in the San Diego area, gardening and creating art.
-- 🌱 I’m currently learning how to tattoo, and use Watercolors.
-- 📖 I'm currently reading: [Psycho-Cybernetics](https://amzn.to/3c8zPGG), [The Culting of America](https://amzn.to/4uzZiw6), [Diagnosis: MERCURY](https://amzn.to/3NplE2v), and [Parable of the Sower](https://amzn.to/3P1e4M3)
-- 📫 How to reach me: [Email](https://fatpony.me/contact) | [Instagram](https://instagram.com/theeeecaptain)
+Speaking of ponies, I spent about 20-years working professionally with horses. Now I mostly just draw and paint them. I live in San Diego with my dog, Millie, where I work, write, and create small surrealist mixed media art. You can find [my artwork online](https://shop.captainerica.com), or come say hi if you see me behind a table at a local art market.
+
+![ELECTRIC Art Collection](https://cdn.shopify.com/s/files/1/0507/4010/1319/files/ELECTRIC_Collection.png?v=1796092216)
+
+## A few things I’ve built
+
+- **[Shape Shft](https://github.com/ericakfranz/shape-shft)** following my own recent job search, it's an AI resume builder and interview coach. It's designed to help you talk more confidently and naturally with interviewers once you get through the golden application gates.
+- **[Elevator](https://fatpony.me/plugins/elevator/)** is a silly WordPress plugin that escorts you back to the top of the page with "elevator" music. 
+- **[WP Fix Lab](https://github.com/ericakfranz/wp-fix-lab)** is a tool to learn, practice, and demonstrate your troubleshooting abilities against some of the most common WordPress errors.
+- **Coming Soon: Mercurial** an app to help people navigating heavy metal toxicity and other chronic health issues like CIRS stabilize their body and complete chelation rounds.
+
+For more than a decade I've been working in Customer Support/Success in the tech space. My current role is Senior CSM, Escalations & AI Systems at Hume Health.
+
+If you're in need of a good read, a few books I am always recommending:
+ - Psycho-Cybernetics
+ - The Creative Act
+ - Dirt to Soil
+ - Traction
