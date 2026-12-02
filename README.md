@@ -8,7 +8,7 @@ Speaking of ponies, I spent about 20-years working professionally with horses. N
 
 ## A few things I’ve built
 
-- **[Shape Shft](https://github.com/ericakfranz/shape-shft)** following my own recent job search, it's an AI resume builder and interview coach. It's designed to help you talk more confidently and naturally with interviewers once you get through the golden application gates.
+- **[JobShft](https://github.com/ericakfranz/jobshft)** following my own recent job search, it's an AI resume builder and interview coach. It's designed to help you talk more confidently and naturally with interviewers once you get through the golden application gates.
 - **[Elevator](https://fatpony.me/plugins/elevator/)** is a silly WordPress plugin that escorts you back to the top of the page with "elevator" music. 
 - **[WP Fix Lab](https://github.com/ericakfranz/wp-fix-lab)** is a tool to learn, practice, and demonstrate your troubleshooting abilities against some of the most common WordPress errors.
 - **Coming Soon: Mercurial** an app to help people navigating heavy metal toxicity and other chronic health issues like CIRS stabilize their body and complete chelation rounds.
